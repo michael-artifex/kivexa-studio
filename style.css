@@ -1,0 +1,313 @@
+
+:root{
+    --bg:#e9e9e9;
+    --secondaire:#153270;
+    --surface:#ffffff;
+    --text:#ffffff;
+    --accent:#2563EB;
+    --accent-text:#090324;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+html,body{
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+body{
+    margin: 0;
+    background-color:var(--bg) ;
+    font-family: 'inter',arial,sans-serif;
+    
+}
+h1,h2,h3{
+    font-weight: 700;
+}
+.nav-bar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    background-color: #153270cc;
+    backdrop-filter: blur(10px);
+    z-index: 1000; /* Garde toujours le menu au-dessus des cartes */
+    padding: 15px;
+    
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color:var(--text)
+}
+.logo-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.nav-bar .liens, .nav-bar .bouton{
+    display: none;
+}
+.nav-bar .liens a:hover{
+    color: rgb(127, 127, 221);
+}
+
+.hero{
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('images/fond-d_ecran.webp');
+    /* L'image remplit tout l'espace sans se déformer */
+    background-size: cover;
+    /* Centre l'image */
+    background-position: center;
+    /*evite que l'image se repete*/
+    background-repeat: no-repeat;
+    /*hauteur de la section (ex: 100% de la hauteur de l'ecran)*/
+    min-height: 100vh;
+    /*centrer le contenue(titre , bouton)*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+  
+    
+}
+.bouton{
+    border-radius: 100px;
+    padding: 12px;
+    margin: 5px;
+
+}
+.bouton:hover{
+    background-color:var(--secondaire) ;
+    color: var(--text);
+}
+.boutonnav{
+    border-radius: 30px;
+    background-color:var(--secondaire) ;
+    color: var(--text);
+}
+.boutonnav:hover{
+     background-color:var(--text) ;
+    color: var(--secondaire);   
+       
+}
+/*services*/
+.services h2{
+    text-align: center;
+}
+/*la cartes */
+.cartes{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.cartes .carte{
+    border: 1px solid var(--surface);
+    border-radius: 20px;
+    background-color: var(--surface);
+    overflow: hidden;
+    /*aerer les cartes */
+    margin: 16px;
+    
+    
+}
+.cartes .carte img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    
+}
+/*aerer les texte dans les cartes de services*/
+.cartes .carte .nom,
+.cartes .carte .description,
+.cartes .carte .bouton{
+    margin: 16px;
+}
+/*realisation*/
+.realisation h2{
+    text-align: center;
+}
+/*les cartes*/
+.cartes-realisation{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+
+}
+.cartes-realisation .carte{
+    border: 1px solid var(--surface);
+    border-radius: 20px;
+    background-color: var(--surface);
+    overflow: hidden;
+    /*aerer les espace autour des cartes (entre la bordure de la fenetre et celle de la carte et audessus et en desous)*/
+    margin: 16px;
+}
+
+.cartes-realisation .carte img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+/*aerer les texte dans les cartes de realisation*/
+.cartes-realisation .carte .nom,
+.cartes-realisation .carte .description,
+.cartes-realisation .carte .typerel{
+    margin: 16px;
+}
+/*a propos*/
+.a-propos {
+    text-align: center;
+    margin: 16px;/* pour aerer le text de la bordure de la fenetre , en gros pour que ça ne se colle pas a la bordure de la fenetre de l'ecran*/
+}
+.a-propos ul{
+    padding: 0; /* Supprime le décalage par défaut à gauche */
+    list-style-position: inside;/* Ramène les points à côté du texte */
+}
+/* footer */
+footer{
+    background-color: var(--secondaire);
+    color: var(--text);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+/* contact et formulaire*/
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .contact .carteform{
+
+    background-color: var(--surface);
+    border-radius: 20px;
+    padding: 16px;
+    color: var(--accent-text);
+    border: 1px solid var(--accent);
+    margin: 16px;
+    
+}
+/*arret  du contact et formulaire faute de moyen technique et intellectuelle. a revoir*/
+/*le dernier pied de page*/
+.pieddepied{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: var(--accent-text);
+    padding: 20px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+/*liens de navigation qui ne changera pas malgrer les media querie et qui na pas besoin de changer*/
+.navigation{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.navigation .liens{
+    list-style: none;
+    margin: 3px;
+    padding: 0;
+}
+.navigation .liens a{
+    color: white;
+    text-decoration: none;
+    margin: 3px;
+    
+}
+.navigation .liens a:hover{
+    color: var(--secondaire);
+}
+/*copyright*/
+.copyright{
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid gray;
+    padding: 20px;
+    margin: 0;
+    background-color: var(--accent-text);
+
+}
+/*jai fini avec le mobil first , il faut maitenant faire le media querie de la version tablette et desktop*/
+/*il faut que j'arrange la typo(couleur ) */
+.services h2,
+.realisation h2,
+.a-propos h2{
+    color:var(--secondaire);
+    /*faut aérer les titres */
+    margin: 16px;
+}
+/*le debut du responsive disign pour desktop et tablette . du telephone au destop puis je finis par la tablette*/
+@media(min-width:800px){
+    /*faire disparaitre le bouton le bouton de nav*/
+    .boutonnav{
+        display: none;
+
+    }
+    .nav-bar .liens{
+        display: flex;
+        list-style: none;
+        gap: 12px;
+
+    }
+    .nav-bar .liens a {
+        text-decoration: none;
+        color: var(--text);
+    }
+    .nav-bar .bouton{
+        display: inline-block;
+    }
+    /*les cartes de services*/
+    .cartes{
+    display: flex;
+    flex-direction:row;
+    flex-wrap: wrap;
+    gap: 24px;  
+    justify-content: center;
+    align-items: stretch;
+    }
+    .cartes .carte{
+        max-width: 300px;
+        min-height: 520px;
+        flex-basis: 300px;
+        flex-grow: 1;
+        
+        
+        
+    }
+    /*les cartes de realisations*/
+    .cartes-realisation{
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+
+
+
+}
+.cartes-realisation .carte{
+    max-width: 300px;
+    flex-basis: 299px;
+    flex-grow: 1;
+    align-items: center;
+}
+/*le formulaire*/
+footer .contact .carteform{
+    padding: 36px;
+}
+/*pied;logo,nav liens et copyright*/
+.pieddepied{
+    flex-direction: row;
+}
+
+
+
+}

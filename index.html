@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kivexa-studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    
+</head>
+<body><!-- entête -->
+    <header><!-- bar de navigation -->
+        <nav class="nav-bar">
+            <div class="logo">
+                <img class="logo-img" src="images/kivexalogo.png" alt="logo kivexa">
+                <span>kivexa-studio</span>
+            </div>
+            <button class="boutonnav">☰</button>
+            <ul class="liens">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#realisations">Réalisations</a></li>
+                <li><a href="#a-propos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="bouton">Demander un devis</button>
+        </nav>
+    </header>
+    <main><!-- hero -->
+        <section class="hero" id="accueil">
+            <h1>Nous transformons vos idées en expériences numériques</h1>
+            <p>Kivexa-studio est un pilier central pour la resolution des problemes , pour les entreprise et activités</p>
+            <button class="bouton">Nos services</button>
+            <!--assure toi que le hero aie une image en fond d'ecrans apartir du  css-->
+        </section>
+        <!-- service -->
+        <section class="services" id="services">
+            <h2 >Services</h2>
+            <div class="cartes">
+                <div class="carte">
+                    <img src="images/vitrine.webp" alt="site vitrine" loading="lazy">
+                    <h3 class="nom">Création de sites vitrines</h3>
+                    <p class="description">Nous créons des sites vitrine qui inspire confiance a vos client</p>
+                    <button class="bouton">En savoir plus</button>
+                </div>
+                <div class="carte">
+                    <img src="images/boutique.webp" alt="boutique en ligne" loading="lazy">
+                    <h3 class="nom">Création de boutiques en ligne</h3>
+                    <p class="description">Nous vous créons une boutique en lignes pour vous permettre de toucher plus de clients</p>
+                    <button class="bouton">En savoir plus</button>
+                </div>
+                <div class="carte">
+                    <img src="images/disignuiux.webp" alt="image de site disigner" loading="lazy">
+                    <h3 class="nom">Design UI/UX</h3>
+                    <p class="description">Nous rendons votre site visuellement élégants , at adaptable a n'importe qu'elle ecrans</p>
+                    <button class="bouton">En savoir plus</button>
+                </div>
+                <div class="carte">
+                    <img src="images/maintenance.webp" alt="image de maintenance" loading="lazy">
+                    <h3 class="nom">Maintenance de sites web</h3>
+                    <p class="description">Nous maintenons vos site web en d'etre fonctionnelle de maniere permanante</p>
+                    <button class="bouton">En savoir plus</button>
+                </div>
+            </div>
+        </section><!-- realisation -->
+        <section class="realisation" id="realisations">
+            <h2 >Réalisations</h2>
+            <div class="cartes-realisation">
+                <div class="carte">
+                    <img src="images/habillement.webp" alt="image d'une maison d'habillement" loading="lazy">
+                    <h3 class="nom">Jesus sauveur</h3>
+                    <p class="description">Un site vitrine pour une maison d'habillement à la gombe</p>
+                    <p class="typerel">Site vitrine</p>
+                </div>
+                <div class="carte">
+                    <img src="images/boutiqueparfum.webp" alt="boutique de parfums" loading="lazy">
+                    <h3 class="nom">Parfumix</h3>
+                    <p class="description">Une boutique en ligne pour vendre,acheté et livré ou commander du parfums</p>
+                    <p class="typerel">Boutique e-commerce</p>
+                </div>
+                <div class="carte">
+                    <img src="images/resto.webp" alt="image restaurant de luxe" loading="lazy">
+                    <h3 class="nom">Le gourmet</h3>
+                    <p class="description">Un site pour restaurant qui presente ses services et ces menu,elegant , responsive et maintenue</p>
+                    <p class="typerel">Vitrine,disign ui/ux,maintenance</p>
+                </div>
+            </div>
+        </section>
+        <section class="a-propos" id="a-propos">
+            <h2 >Pourquoi nous choisir ?</h2>
+            <ul>
+                <li>Nous sommes les moins chers du marché</li>
+                <li>Nous somme serieux et digne de confiance</li>
+                <li>Nous donnons des maquettes et des devis gratuitement </li>
+            </ul>
+        </section>
+    </main>
+    <footer><!-- pied de page -->
+        <section class="contact" id="contact">
+        <!--faut faire le formulaire et la suite-->
+            <h2>Contactez-nous</h2>
+            <div class="carteform">
+                <form action="">
+                    <label for="nom">Nom :</label><br>
+                    <input type="text" id="nom" placeholder="Votre nom" required><br><br>
+                    <label for="email">Email :</label><br>
+                    <input type="email" id="email" placeholder="Votre email" required><br><br>
+                    <label for="sujet">Sujet :</label><br>
+                    <select  id="sujet" required>
+                        <option value="">-- Choisissez votre sujet --</option>
+                        <option value="Création de sites vitrines">Création de sites vitrines</option>
+                        <option value="Création de boutiques en ligne">Création de boutiques en ligne</option>
+                        <option value="Design UI/UX">Design UI/UX</option>
+                        <option value="Maintenance de sites web">Maintenance de sites web</option>
+                    </select><br><br>
+                    <label for="message">Message :</label><br>
+                    <textarea  id="message" placeholder="Votre message" rows="4" required></textarea><br><br>
+                    <button class="bouton"type="submit">Envoyer</button>
+                </form>
+            </div>
+        </section>
+        <div class="pieddepied">
+            <img class="logo-img"  src="images/kivexalogo.png" alt="logo kivexa" loading="lazy">
+            <div class="navigation">
+                <h2>Navigation</h2>
+                <ul class="liens">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#realisations">Réalisations</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="cordonners">
+                <h2>coordonnées</h2>
+                <div class="cordonner">
+                    <p>C/MATETE Q/NGILIMA AV/MAIN-NDOMBE AV/BABOTOLA</p>
+                    <p>0836382098 <br> 0857333429</p>
+                    <p>kivexa-studio@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Kivexa-studio. Tous droits réservés.</div>           
+    </footer>
+</body>
+</html>
